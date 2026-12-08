@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vikash Shop - Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #eef2ff 0%, #e0f2fe 100%);
+      color: #1e293b;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4f46e5 0%, #0d9488 100%);
+      color: #fff;
+      padding: 3rem 1rem;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.4rem;
+      letter-spacing: 0.5px;
+    }
+
+    header p {
+      color: #e0e7ff;
+      font-size: 1.1rem;
+    }
+
+    nav {
+      margin-top: 1.2rem;
+    }
+
+    nav a {
+      color: #fff;
+      background-color: rgba(255, 255, 255, 0.15);
+      text-decoration: none;
+      margin: 0 6px;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-weight: 500;
+      transition: background-color 0.2s;
+    }
+
+    nav a:hover {
+      background-color: rgba(255, 255, 255, 0.3);
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem;
+    }
+
+    section {
+      background: #fff;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      border-radius: 12px;
+      border-top: 5px solid #4f46e5;
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+    }
+
+    section:nth-child(2) {
+      border-top-color: #0d9488;
+    }
+
+    section:nth-child(3) {
+      border-top-color: #f59e0b;
+    }
+
+    h2 {
+      margin-bottom: 1rem;
+      color: #312e81;
+      border-bottom: 2px solid #f1f5f9;
+      padding-bottom: 0.5rem;
+    }
+
+    .project {
+      background-color: #f8fafc;
+      border-left: 4px solid #0d9488;
+      padding: 1rem 1.2rem;
+      margin-bottom: 1rem;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .project h3 {
+      color: #0f766e;
+      margin-bottom: 0.3rem;
+    }
+
+    /* Form Styling */
+    .form-group {
+      margin-bottom: 1.2rem;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 0.4rem;
+      font-weight: 600;
+      color: #334155;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 0.75rem;
+      border: 2px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 1rem;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: #4f46e5;
+      box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+    }
+
+    button {
+      background: linear-gradient(135deg, #4f46e5 0%, #0d9488 100%);
+      color: #fff;
+      border: none;
+      padding: 0.9rem 1.8rem;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.15s, box-shadow 0.2s;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(79, 70, 229, 0.35);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: #475569;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Vikash Shop</h1>
+    <p>Creative Showcase &amp; Store Portfolio</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Products &amp; Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Vikash Shop</h2>
+      <p>Welcome to <strong>Vikash Shop</strong>! We showcase quality products, creative designs, and custom solutions tailored to your needs.</p>
+    </section>
+
+    <!-- Featured Work / Products Section -->
+    <section id="projects">
+      <h2>Featured Highlights</h2>
+      <div class="project">
+        <h3>1. Signature Collection</h3>
+        <p>Explore our bestselling items and custom-crafted catalog designed for everyday value.</p>
+      </div>
+      <div class="project">
+        <h3>2. Custom Orders &amp; Services</h3>
+        <p>Personalized solutions built to match your exact preferences and budget.</p>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact">
+      <h2>Contact Vikash Shop</h2>
+      <form action="#" method="POST">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="inquiry">What are you looking for?</label>
+          <select id="inquiry" name="inquiry">
+            <option value="order">Product Inquiry / Order</option>
+            <option value="custom">Custom Request</option>
+            <option value="support">Customer Support</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message to Vikash Shop..." required></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>
+    &copy; 2026 Vikash Shop. All rights reserved.
+  </footer>
+
+</body>
+</html>
